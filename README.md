@@ -1,8 +1,17 @@
 # OmniGoal Tracker
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![React](https://img.shields.io/badge/React-19-61dafb?logo=react&logoColor=white)](https://react.dev)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+[![Vite](https://img.shields.io/badge/Vite-7-646cff?logo=vite&logoColor=white)](https://vitejs.dev)
+[![Supabase](https://img.shields.io/badge/Supabase-Postgres-3ecf8e?logo=supabase&logoColor=white)](https://supabase.com)
+[![OpenAI](https://img.shields.io/badge/OpenAI-gpt--5--mini-412991?logo=openai&logoColor=white)](https://openai.com)
+
 A personal goal-tracking dashboard that pulls together learning, fitness, projects, code practice, and news into one app — with an AI coach (OpenAI `gpt-5-mini`) that gives daily briefings and weekly reports based on your real data.
 
 Built with React + TypeScript + Vite. Cloud sync via Supabase. Optional automated Fitbit sync via GitHub Actions.
+
+![OmniGoal Tracker dashboard](assets/dashboard.png)
 
 ## Why I built this
 
