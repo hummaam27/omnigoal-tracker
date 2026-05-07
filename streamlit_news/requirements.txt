@@ -1,0 +1,11 @@
+# NEWS UPDATE Tab - Dependencies
+# Install with: pip install -r requirements.txt
+
+streamlit>=1.28.0
+feedparser>=6.0.10
+pandas>=2.0.0
+
+# Optional - for future extensions
+# tweepy>=4.14.0        # X/Twitter API integration
+# praw>=7.7.0           # Reddit API integration
+# requests>=2.31.0      # General HTTP requests
